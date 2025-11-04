@@ -1,5 +1,5 @@
 README.md
-	# 🚗 Employee Turnover Prediction — Salifort Motors
+# 🚗 Employee Turnover Prediction — Salifort Motors
 
 ### 📘 Project Overview
 This project analyzes employee data to predict turnover for **Salifort Motors**, a company facing high employee attrition rates.  
@@ -97,3 +97,4 @@ EDA steps included:
 **Idriss Kargbo**  
 📫 [LinkedIn Profile (add link here)]  
 🔗 [GitHub: Ialuma](https://github.com/Ialuma)
+Updated project README to final version
