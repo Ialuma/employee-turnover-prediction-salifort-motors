@@ -1,4 +1,5 @@
-# 🚗 Employee Turnover Prediction — Salifort Motors
+README.md
+	# 🚗 Employee Turnover Prediction — Salifort Motors
 
 ### 📘 Project Overview
 This project analyzes employee data to predict turnover for **Salifort Motors**, a company facing high employee attrition rates.  
@@ -87,7 +88,7 @@ EDA steps included:
 
 ### 🧩 Next Steps
 - Explore **XGBoost** and **SHAP** for feature explainability  
-- Deploy model via **Streamlit** or **FastAPI**  
+- Deploy the model using **Streamlit** or **FastAPI**  
 - Build a **dashboard** in Tableau or Power BI  
 
 ---
